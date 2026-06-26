@@ -186,9 +186,10 @@ Yes. Heavy-duty crate designs are available to support machinery, industrial equ
 Yes. Wholesale supply programs support recurring commercial, manufacturing, and distribution requirements.
 
 ---
-
 # Contact bluerose packaging
 
-Dependable industrial shipping crates help businesses improve product protection, transportation efficiency, and supply chain performance. Choose bluerose packaging for industrial shipping crate solutions engineered to deliver reliable protection across a wide range of commercial and industrial shipping applications.
+Protect your products with industrial shipping crates designed to support safe handling, secure transportation, and dependable storage. bluerose packaging offers durable crating solutions for businesses shipping machinery, equipment, and high-value products across commercial and industrial markets.
+
+Whether you require custom-built crates, export-compliant packaging, or wholesale supply programs, our team can help you find the right solution for your shipping requirements. Contact bluerose packaging today to request a quote and learn more about our industrial shipping crate solutions.
 
 ---
