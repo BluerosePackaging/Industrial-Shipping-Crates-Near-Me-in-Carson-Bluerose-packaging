@@ -1,4 +1,4 @@
-# Industrial Shipping Crates Near Me in Carson | bluerose packaging
+# Industrial Shipping Crates Near Me in Carson | Bluerose packaging
 
 Reliable product protection during storage and transportation is essential for businesses handling heavy, oversized, fragile, or high-value equipment. Industrial shipping crates provide durable packaging solutions designed to safeguard products from impact, vibration, moisture, and handling stresses throughout the supply chain.
 
