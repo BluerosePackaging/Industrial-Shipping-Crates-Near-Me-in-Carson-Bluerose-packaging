@@ -192,7 +192,3 @@ Yes. Wholesale supply programs support recurring commercial, manufacturing, and 
 Dependable industrial shipping crates help businesses improve product protection, transportation efficiency, and supply chain performance. Choose bluerose packaging for industrial shipping crate solutions engineered to deliver reliable protection across a wide range of commercial and industrial shipping applications.
 
 ---
-
-# Meta Description
-
-Protect valuable shipments with Industrial Shipping Crates Near Me in Carson from bluerose packaging. Custom wood crates, export-ready packaging, heavy-duty shipping solutions, and wholesale industrial crate supply for secure transportation.
